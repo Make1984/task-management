@@ -1,0 +1,12 @@
+// This is a generated file; do not edit or check into version control.
+FLUTTER_ROOT=/Users/keitamatsushita/flutter
+FLUTTER_APPLICATION_PATH=/Users/keitamatsushita/モバイルアプリケーション開発/flutter_application_saisyuukadai
+COCOAPODS_PARALLEL_CODE_SIGN=true
+FLUTTER_TARGET=/Users/keitamatsushita/モバイルアプリケーション開発/flutter_application_saisyuukadai/lib/main.dart
+FLUTTER_BUILD_DIR=build
+FLUTTER_BUILD_NAME=1.0.0
+FLUTTER_BUILD_NUMBER=1
+DART_OBFUSCATION=false
+TRACK_WIDGET_CREATION=true
+TREE_SHAKE_ICONS=false
+PACKAGE_CONFIG=/Users/keitamatsushita/モバイルアプリケーション開発/flutter_application_saisyuukadai/.dart_tool/package_config.json
